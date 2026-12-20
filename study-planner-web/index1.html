@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <div class="card">
+
+            <div class="header">
+
+                <div>
+
+                    <h1>Study Planner</h1>
+
+                    <div class="small">
+                        Plan your studies and track your progress
+                    </div>
+
+                </div>
+
+                <button
+                    class="btn-danger"
+                    onclick="exitPlanner()">
+
+                    Exit
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- MENU -->
+
+        <div class="card menu">
+
+            <button onclick="showSection('add')">
+                Add Subject
+            </button>
+
+            <button onclick="showSection('view')">
+                View Subjects
+            </button>
+
+            <button onclick="showSection('recommend')">
+                Smart Recommendation
+            </button>
+
+            <button onclick="showSection('progressUpdate')">
+                Update Progress
+            </button>
+
+            <button onclick="showSection('progress')">
+                Progress Report
+            </button>
+
+            <button
+                class="btn-green"
+                onclick="saveData()">
+
+                Save Data
+
+            </button>
+
+        </div>
+
+
+        <!-- DAILY REMINDER -->
+
+        <div
+            id="reminderBox"
+            class="card">
+        </div>
+
+
+        <!-- MAIN SECTION -->
+
+        <div
+            id="section"
+            class="card">
+
+            <h2>Welcome </h2>
+
+            <p>
+                Select an option above to start
+                planning your studies.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
